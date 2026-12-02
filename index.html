@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <meta name="description" content="Rock Strike Guitars Pro Toolkit — Professional chromatic guitar tuner and tap tempo metronome. Built for Christian rock guitarists.">
+    <meta name="description" content="Rock Strike Tuner — Free chromatic guitar tuner, metronome, and practice timer. Built for Christian rock guitarists.">
     <meta name="theme-color" content="#e53935">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="RSG Pro">
+    <meta name="apple-mobile-web-app-title" content="Rock Strike Tuner">
     <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAADk0lEQVR4nLVWsY4jRRB9r3pmPL61b+0F6YCQACRiJEISMn6AABL+AYn8YlII+QxIyQlAIkJCIriVEAt7u2uvPZ7prkcw3lmvx2P2JChNMOqurtdV/br68WQywwHjzr8OOTzWM+sPSZKc3YJHxacAEqT9C4DkeV7mRRksHA28by5vmk29WQEk79PiTokEcDKdZ9kopcbdXwmAtBAyeVouL1NKHcYuAE5nz5LH2GwA8uH6tgIGAnBIQt8BUAh5UZTXV3+mFFuMbcnkPpnO3WOsN6SRxMPPSIEL140rgdZzIElaSrGuq8n0rAM2AJLyosyyomk2tP1TAkAgAgX54cnoo5PRzKyW2PcDSKbYkCzHE8kBZAAlz4sypYj9vO8BNq7nbzz9fHbi0g+r+rPzSwE8RDGSMTZ5PqpWiy2rCAQL7t4PH4AAECgM7xb5Srp2vV1kT427s3sIkpsFkoCy+xPqmYBrV7uDSrp1GRCAtXSVtJIC4MATMuPgbTlw0XYr8+Xr0/dGWSUIeqcIteTA3Pj1m7MI5MBF8q/+XiySwgEMAcwA9WcMuHV98KT44rVpxDaJlSsKBEbkx9MSQBLmwX7ZNN9e3Z6ZJfXjD2fgQElE4MZlW+dtuQUsXQCiMDaV5GA3kQ6Qsg1REr/W6aeqlrByVS3p7mYraS059Fsdf1zXY1IH+AQMnYGAjLyI6ZMXl/NAF2rpm7fm74+LxnWR/NMXl2spJxaul8lLcqixDJZIQEFupPPGWxbVd+3BgT9iallEcjwc/RhAixGAls/+kO8FGYEACDjeFI8BYOeC9AnSfcft8CH/h/Z/AugVAYbKdcxIAzjQQx96AgXpQBJyPm5fBB6ZAYEo/F7HqfEss/PGb4euaA8hu8caNgEj8vnFzffLKiN+rpooFUc6xI5l7XqXmwUNQAnIiJX03bISNCaPRZdoJrkk0gwQiabZhJD3z68juwMGPA12GkJG+vA9EBRC3jS1ugxIqzfr8XgSQt6pAQAEcj185g5tu6HdD0utZqjWSzPrXjQAWC4uT2fP6nqdYmxVAoBMB97RPYukg4TampTjyeLmLylt3+NOF0kKIZtMz0Cm2LjchFJp+DXcWsWQSCNDyEm7Xb5smqrTkA+ElyQCo3KSFyMzA2gH2vy+OQHQ3VOs1+ullMjQVZN9dS13AG2J7tTvUJ3UaUBBEqwnqw50U5p1kocAQAzlsaOludW8+57/AHin3w4ruc0uAAAAAElFTkSuQmCC">
     <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
-    <title>Rock Strike Guitars — Pro Toolkit</title>
+    <title>Rock Strike Tuner — Free Edition</title>
 
     <!-- ╔══════════════════════════════════════════════════╗
          ║  GOOGLE ANALYTICS — ADD YOUR MEASUREMENT ID     ║
@@ -30,7 +30,7 @@
         :root {
             --bg:#0b0c10; --panel:#14161e; --border:rgba(255,255,255,0.06);
             --text:#f0f0f0; --muted:#6b7280; --accent:#e53935;
-            --accent-dim:rgba(229,57,53,0.12); --green:#00e676; --amber:#ff9100;
+            --accent-dim:rgba(229,57,53,0.12); --green:#00e676;
             --needle:#ffffff; --btn-bg:#1e2130; --btn-border:#2e3347;
             --nav-h:68px;
         }
@@ -78,7 +78,6 @@
         .brand .subtitle { margin:1px 0 0; font-size:10px; color:var(--muted); font-weight:600; }
         .header-btns { display:flex; gap:7px; align-items:center; flex-shrink:0; padding-top:2px; }
         .hdr-btn, a.hdr-btn { background:transparent; color:var(--accent); border:1px solid var(--accent); padding:8px 12px; border-radius:8px; font-size:11px; font-weight:700; cursor:pointer; white-space:nowrap; text-decoration:none; display:inline-flex; align-items:center; }
-        .hdr-btn.solid { background:var(--accent); color:#fff; }
 
         /* ── Scripture ── */
         .scripture {
@@ -114,21 +113,6 @@
         .nav-tab.active { color:var(--accent); border-top:2px solid var(--accent); }
         .nav-tab .metro-live { display:none; width:8px; height:8px; border-radius:50%; background:var(--green); position:absolute; top:14px; right:calc(50% - 28px); box-shadow:0 0 6px var(--green); }
         .nav-tab .metro-live.on { display:block; }
-
-        /* ── Refund banner ── */
-        .refund-banner { margin:0 14px; background:#7f0000; border:1px solid var(--accent); border-radius:10px; padding:9px 14px; font-size:11px; text-align:center; display:none; }
-
-        /* ── Lockout ── */
-        .lockout {
-            position:fixed; inset:0; background:rgba(6,6,10,0.97);
-            z-index:999; display:none; flex-direction:column;
-            align-items:center; justify-content:center;
-            text-align:center; padding:30px;
-            border:2px solid #7f0000;
-        }
-        .lockout-icon { font-size:52px; margin-bottom:16px; }
-        .lockout h2 { margin:0 0 10px; font-size:22px; text-transform:uppercase; }
-        .lockout p { color:var(--muted); font-size:14px; line-height:1.5; margin-bottom:28px; }
 
         /* ════════════════════════════════
            TUNER VIEW
@@ -256,8 +240,6 @@
         .subdiv-row { background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:14px 16px; }
         .subdiv-label-row { display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; }
         .subdiv-label-txt { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; color:var(--muted); }
-        .subdiv-lock { margin-top:10px; padding:9px 12px; background:rgba(229,57,53,0.06); border:1px dashed var(--accent); border-radius:8px; font-size:11px; color:var(--muted); text-align:center; }
-        .subdiv-lock a { color:var(--accent); text-decoration:none; font-weight:700; }
 
         /* Controls row */
         .metro-controls { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
@@ -296,7 +278,6 @@
         }
         .sound-card-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; }
         .sound-card-title { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; color:var(--muted); }
-        .pro-tag { background:var(--accent); color:#fff; font-size:9px; font-weight:700; padding:3px 7px; border-radius:4px; }
         .sound-slots { display:flex; flex-direction:column; gap:10px; margin-bottom:14px; }
         .sound-slot-row { display:flex; align-items:center; gap:10px; }
         .slot-dot { width:10px; height:10px; border-radius:50%; flex-shrink:0; }
@@ -320,79 +301,6 @@
             transition:background 0.1s,color 0.1s;
         }
         .prev-btn:active { background:var(--accent); color:#fff; border-color:var(--accent); }
-        .sound-lock {
-            padding:12px 14px; background:rgba(229,57,53,0.06);
-            border:1px dashed var(--accent); border-radius:10px;
-            font-size:12px; color:var(--muted); text-align:center;
-        }
-        .sound-lock a { color:var(--accent); text-decoration:none; font-weight:700; }
-
-        /* ── Pro skin lock overlay ── */
-        .lock-overlay {
-            position:fixed; inset:0; background:rgba(6,6,10,0.92);
-            z-index:2000; display:none; align-items:center; justify-content:center; padding:24px;
-        }
-        .lock-card { background:#12141a; border:1px solid var(--accent); border-radius:18px; padding:30px 24px; max-width:320px; width:100%; text-align:center; }
-        .lock-card .lock-icon { font-size:40px; margin-bottom:14px; }
-        .lock-card h3 { margin:0 0 10px; font-size:20px; color:var(--accent); text-transform:uppercase; }
-        .lock-card p { font-size:13px; color:var(--muted); line-height:1.6; margin-bottom:22px; }
-        .lock-btns { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
-        .lock-up-btn { background:var(--accent); color:#fff; border:none; padding:14px; border-radius:10px; font-weight:700; font-size:14px; cursor:pointer; }
-        .lock-no-btn { background:var(--btn-bg); color:var(--muted); border:1px solid var(--btn-border); padding:14px; border-radius:10px; font-weight:600; font-size:13px; cursor:pointer; }
-
-        /* ── Modals ── */
-        .modal-overlay { position:fixed; inset:0; background:rgba(4,4,8,0.98); display:none; overflow-y:auto; padding:20px 14px 30px; z-index:1000; }
-        .modal-card { max-width:420px; margin:0 auto; background:#11131a; border:1px solid #1e2130; border-radius:20px; padding:24px; }
-        .modal-sec { font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:var(--accent); margin:20px 0 10px; }
-        .modal-close-btn { background:var(--accent); color:#fff; border:none; padding:16px; border-radius:12px; width:100%; font-weight:700; font-size:15px; cursor:pointer; margin-top:6px; }
-        .avatar-wrap { position:relative; width:90px; height:90px; margin:0 auto 14px; }
-        .avatar-img { width:100%; height:100%; border-radius:50%; background:#1a1c23; border:2px solid var(--accent); display:flex; align-items:center; justify-content:center; overflow:hidden; }
-        .avatar-img svg { fill:var(--muted); width:44px; height:44px; }
-        .cam-btn { position:absolute; bottom:0; right:0; background:var(--accent); width:30px; height:30px; border-radius:50%; border:2px solid #11131a; display:flex; align-items:center; justify-content:center; cursor:pointer; }
-        .cam-btn svg { fill:#fff; width:15px; height:15px; }
-        input[type=file] { display:none; }
-        .modal-name { font-size:20px; font-weight:700; text-align:center; margin:0 0 4px; }
-        .modal-sub  { font-size:12px; color:var(--muted); text-align:center; margin:0 0 8px; }
-        .status-msg { border-radius:10px; padding:10px 14px; font-size:12px; text-align:center; font-weight:600; border:1px solid; margin-bottom:6px; }
-        .status-msg.pro   { background:rgba(0,230,118,0.08); border-color:var(--green); color:var(--green); }
-        .status-msg.free  { background:var(--panel); border-color:var(--btn-border); color:var(--muted); }
-        .status-msg.amber { background:rgba(255,145,0,0.08); border-color:var(--amber); color:var(--amber); }
-        .status-msg a { color:var(--accent); text-decoration:none; font-weight:700; }
-        .modal-input { width:100%; padding:13px 14px; background:#1a1c23; border:1px solid #242731; color:var(--text); border-radius:10px; font-size:14px; outline:none; margin-bottom:10px; font-family:inherit; }
-        .input-row { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:10px; }
-        .input-row select { background:#1a1c23; border:1px solid #242731; padding:13px 14px; border-radius:10px; font-size:13px; color:var(--text); outline:none; -webkit-appearance:none; }
-        .meta-box { background:#1a1c23; border:1px solid #242731; border-radius:12px; padding:14px; margin-bottom:14px; }
-        .meta-row { display:flex; justify-content:space-between; font-size:12px; margin-bottom:7px; }
-        .meta-row:last-child { margin-bottom:0; }
-        .meta-k { color:var(--muted); font-weight:700; text-transform:uppercase; }
-        .meta-v { font-family:monospace; color:var(--text); }
-        .tier-row { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
-        .tier-box { border-radius:12px; padding:14px; }
-        .tier-free { background:#0d0f18; border:1px solid var(--btn-border); }
-        .tier-pro  { background:var(--accent-dim); border:1px solid var(--accent); }
-        .tier-name { font-size:10px; font-weight:700; text-transform:uppercase; color:var(--muted); margin-bottom:6px; letter-spacing:0.5px; }
-        .tier-pro .tier-name { color:var(--accent); }
-        .tier-price { font-size:20px; font-weight:800; margin-bottom:3px; }
-        .tier-sub { font-size:9px; color:var(--muted); margin-bottom:8px; }
-        .tier-feat { font-size:11px; color:var(--muted); line-height:1.75; }
-        .tier-feat span { color:var(--text); }
-        .upgrade-btn { background:var(--accent); color:#fff; border:none; padding:10px; border-radius:9px; width:100%; font-weight:700; font-size:12px; cursor:pointer; margin-top:10px; }
-        .disc-box { background:#0b0c10; border:1px solid #1e2130; border-radius:12px; padding:16px; margin-bottom:18px; }
-        .disc-sec { margin-bottom:14px; }
-        .disc-sec:last-child { margin-bottom:0; }
-        .disc-head { font-size:10px; font-weight:700; text-transform:uppercase; color:var(--accent); letter-spacing:0.4px; margin-bottom:6px; }
-        .disc-text { font-size:11px; color:var(--muted); line-height:1.65; }
-        .what-you-get { background:var(--accent-dim); border:1px solid var(--accent); border-radius:12px; padding:14px; margin-bottom:16px; }
-        .what-title { font-size:10px; font-weight:700; color:var(--accent); text-transform:uppercase; margin-bottom:8px; }
-        .what-list { font-size:12px; color:var(--muted); line-height:1.85; }
-        .what-list span { color:var(--text); }
-        .guarantee-note { text-align:center; font-size:11px; color:var(--muted); margin-bottom:14px; line-height:1.6; }
-        .dev-box { background:#0d0f18; border:1px solid #2a1010; border-radius:12px; padding:14px; margin-bottom:14px; }
-        .dev-title { font-size:10px; color:var(--accent); font-weight:700; text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
-        .dev-grid { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:8px; }
-        .dev-btn { background:#1e2130; border:1px solid #3a3f50; color:var(--muted); padding:10px; font-size:11px; border-radius:8px; cursor:pointer; }
-        .dev-btn.g { border-color:#00c853; color:#b9f6ca; }
-
         /* footer */
         .view-footer { text-align:center; font-size:10px; color:var(--muted); opacity:0.5; padding-bottom:4px; }
         .view-footer .tsl { color:var(--accent); font-weight:700; }
@@ -456,43 +364,17 @@
 </head>
 <body>
 
-<!-- Lockout -->
-<div class="lockout" id="lockoutScreen">
-    <div class="lockout-icon">🔒</div>
-    <h2>License Deactivated</h2>
-    <p>Your refund has been fully processed. Access for this device has expired.</p>
-    <button class="modal-close-btn" style="background:#1e2130;max-width:200px;" onclick="resetState()">← Restart Demo</button>
-</div>
-
-<!-- Pro skin lock -->
-<div class="lock-overlay" id="lockOverlay">
-    <div class="lock-card">
-        <div class="lock-icon">🔒</div>
-        <h3>Pro Theme</h3>
-        <p>This theme is included in the Pro Toolkit. Upgrade once for $14.99 and unlock all 11 Pro themes plus every future update.</p>
-        <div class="lock-btns">
-            <button class="lock-up-btn" onclick="closeLock();openPricing();">Upgrade →</button>
-            <button class="lock-no-btn" onclick="closeLock()">Not Now</button>
-        </div>
-    </div>
-</div>
-
 <div class="app-shell">
-
-    <!-- Refund banner -->
-    <div class="refund-banner" id="refundBanner"></div>
 
     <!-- Header -->
     <div class="header">
         <div class="brand">
             <h1>Rock Strike Guitars</h1>
             <p class="slogan">Striking Chords for the Lord!</p>
-            <p class="subtitle" id="brandSub">Christian Rock Guitar Pro Toolkit</p>
+            <p class="subtitle">Free Guitar Tuner &amp; Metronome</p>
         </div>
         <div class="header-btns">
             <a href="mailto:rockstrikelabs@gmail.com" class="hdr-btn">Support</a>
-            <button class="hdr-btn" onclick="openPricing()">Pricing</button>
-            <button class="hdr-btn solid" onclick="openAccount()">My Account</button>
         </div>
     </div>
 
@@ -529,25 +411,21 @@
         <div class="theme-wrap">
             <div class="theme-label">Theme</div>
             <select class="theme-select" id="skinSelect" onchange="handleSkinChange()">
-                <optgroup label="── Free Themes ──">
-                    <option value="">Standard Dark</option>
-                    <option value="skin-crimson">Neon Crimson</option>
-                    <option value="skin-gold">Gold Stage</option>
-                    <option value="skin-worship">Chamber Worship</option>
-                </optgroup>
-                <optgroup label="── Pro Themes 🔒 ──">
-                    <option value="skin-overdrive">Metal Overdrive</option>
-                    <option value="skin-sunburst">Vintage Sunburst</option>
-                    <option value="skin-gothic">Gothic Metal</option>
-                    <option value="skin-synthwave">Neon Synthwave</option>
-                    <option value="skin-platinum">Liquid Platinum</option>
-                    <option value="skin-stealth">Blackout Stealth</option>
-                    <option value="skin-cyberpunk">Cyberpunk Industrial</option>
-                    <option value="skin-royal">Royal Navy</option>
-                    <option value="skin-sanctuary">Deep Sanctuary</option>
-                    <option value="skin-frost">Glacial Frost</option>
-                    <option value="skin-acid">Acid Green</option>
-                </optgroup>
+                <option value="">Standard Dark</option>
+                <option value="skin-crimson">Neon Crimson</option>
+                <option value="skin-gold">Gold Stage</option>
+                <option value="skin-worship">Chamber Worship</option>
+                <option value="skin-overdrive">Metal Overdrive</option>
+                <option value="skin-sunburst">Vintage Sunburst</option>
+                <option value="skin-gothic">Gothic Metal</option>
+                <option value="skin-synthwave">Neon Synthwave</option>
+                <option value="skin-platinum">Liquid Platinum</option>
+                <option value="skin-stealth">Blackout Stealth</option>
+                <option value="skin-cyberpunk">Cyberpunk Industrial</option>
+                <option value="skin-royal">Royal Navy</option>
+                <option value="skin-sanctuary">Deep Sanctuary</option>
+                <option value="skin-frost">Glacial Frost</option>
+                <option value="skin-acid">Acid Green</option>
             </select>
         </div>
 
@@ -601,11 +479,10 @@
             <button class="accent-tog on" id="accentToggle" onclick="toggleAccent()">Accents: ON</button>
         </div>
 
-        <!-- Subdivision selector (Pro) -->
+        <!-- Subdivision selector -->
         <div class="subdiv-row">
             <div class="subdiv-label-row">
                 <span class="subdiv-label-txt">Rhythm Subdivision</span>
-                <span class="pro-tag">PRO</span>
             </div>
             <select class="m-select" id="subdivSelect" onchange="setSubdivision()" style="width:100%;">
                 <option value="quarter">Quarter Notes (♩)</option>
@@ -616,15 +493,12 @@
                 <option value="revgallop">Reverse Gallop — short-short-long</option>
                 <option value="shuffle">Shuffle / Swing</option>
             </select>
-            <div class="subdiv-lock" id="subdivLockNotice" style="display:none;">
-                🔒 Subdivisions are a <a href="#" onclick="openPricing();return false;">Pro feature — Upgrade $14.99 →</a>
-            </div>
         </div>
 
 
         <!-- Timed practice and optional recovery intervals -->
         <section class="practice-card" aria-label="Timed practice">
-            <div class="practice-heading"><span>Practice Timer</span><span class="pro-tag" id="practiceProTag">PRO REST</span></div>
+            <div class="practice-heading">Practice Timer</div>
             <div class="practice-fields">
                 <label>Play (seconds)<input id="practicePlay" type="number" min="5" max="7200" value="300" inputmode="numeric"></label>
                 <label>Rest (seconds)<input id="practiceRest" type="number" min="0" max="600" value="30" inputmode="numeric"></label>
@@ -636,14 +510,13 @@
                 <button id="practiceToggle" onclick="togglePractice()">START SESSION</button>
                 <button onclick="resetPractice()">RESET</button>
             </div>
-            <div class="practice-note">Free: one timed playing interval. Pro: automatic rest and repeat rounds. The metronome is silent during rest. Keep this page visible for reliable mobile playback.</div>
+            <div class="practice-note">Set the playing time, rest time, and number of rounds. The metronome pauses during rest. Keep this page visible for reliable mobile playback.</div>
         </section>
 
         <!-- Sound panel -->
         <div class="sound-card">
             <div class="sound-card-header">
                 <div class="sound-card-title">Beat Sounds</div>
-                <span class="pro-tag">PRO</span>
             </div>
 
             <div id="soundPanel">
@@ -702,9 +575,6 @@
                 </div>
             </div>
 
-            <div class="sound-lock" id="soundLock" style="display:none;">
-                🔒 Beat sounds are a <a href="#" onclick="openPricing();return false;">Pro feature — Upgrade $14.99 →</a>
-            </div>
         </div>
 
         <div class="view-footer">
@@ -781,6 +651,13 @@
                 <div class="help-card-title">Frequently Asked Questions</div>
             </div>
             <div class="faq-list" id="faqList"></div>
+            <div class="help-card">
+                <div class="help-card-title">About Rock Strike Tuner</div>
+                <p class="help-card-text"><strong>✝ Faith Statement</strong><br>Rock Strike Guitars is a faith-based platform built on Christian values. Our tools and content are created to honor God and serve the guitar community. We believe music is a gift from the Lord.</p>
+                <p class="help-card-text"><strong>Instrument & Equipment Safety</strong><br>Rock Strike Labs and Rock Strike Guitars assume no liability for damage to instruments or equipment from use of this tuning tool. Always tune gradually. Over-tightening strings can cause breakage or neck stress.</p>
+                <p class="help-card-text"><strong>Accuracy Disclaimer</strong><br>This tuner uses real-time microphone input and autocorrelation pitch detection. Accuracy may vary based on device microphone quality and ambient noise. Intended as a practice aid.</p>
+                <p class="help-card-text"><strong>Intellectual Property</strong><br>All software, design, and content are the exclusive property of Rock Strike Labs &copy; 2026. Unauthorized reproduction or resale is strictly prohibited.</p>
+            </div>
         </div>
 
         <div class="view-footer">
@@ -805,171 +682,6 @@
         </button>
     </div>
 
-</div>
-
-<!-- ═══════════════ PRICING MODAL ═══════════════ -->
-<div class="modal-overlay" id="pricingModal">
-    <div class="modal-card">
-        <div style="text-align:center;margin-bottom:20px;">
-            <div style="font-size:20px;font-weight:800;color:var(--accent);text-transform:uppercase;">Rock Strike Guitars</div>
-            <div style="font-size:12px;color:var(--muted);margin-top:4px;">Pro Toolkit — Choose Your Plan</div>
-        </div>
-        <div class="tier-row" style="margin-bottom:16px;">
-            <div class="tier-box tier-free">
-                <div class="tier-name">Free</div>
-                <div class="tier-price" style="color:var(--muted)">$0</div>
-                <div class="tier-sub">Always free</div>
-                <div class="tier-feat">✓ <span>Chromatic tuner</span><br>✓ <span>4 themes</span><br>✓ <span>4/4 metronome</span><br>✓ <span>Reference tones</span><br>✗ Pro themes<br>✗ All time sigs<br>✗ Electric mode</div>
-            </div>
-            <div class="tier-box tier-pro">
-                <div class="tier-name">Pro</div>
-                <div class="tier-price">$14.99</div>
-                <div class="tier-sub">One-time · Lifetime</div>
-                <div class="tier-feat">✓ <span>Everything Free</span><br>✓ <span>11 Pro themes</span><br>✓ <span>All time sigs</span><br>✓ <span>Electric / Line-In</span><br>✓ <span>Custom beat sounds</span><br>✓ <span>Future features</span></div>
-                <button class="upgrade-btn" onclick="handleUpgrade()">Upgrade — $14.99</button>
-            </div>
-        </div>
-        <div class="what-you-get">
-            <div class="what-title">What's included in Pro</div>
-            <div class="what-list">
-                ✓ <span>Real chromatic pitch detection</span><br>
-                ✓ <span>Sample-accurate metronome — zero drift</span><br>
-                ✓ <span>7 synthesized beat sounds</span><br>
-                ✓ <span>11 Pro themes</span><br>
-                ✓ <span>All time signatures</span><br>
-                ✓ <span>Acoustic & Electric / Line-In modes</span><br>
-                ✓ <span>366 daily scripture verses</span><br>
-                ✓ <span>All future updates free</span>
-            </div>
-        </div>
-        <div class="guarantee-note">✝ Faith-based platform &nbsp;·&nbsp; 30-Day Money-Back Guarantee<br>One-Time Payment &nbsp;·&nbsp; No Subscriptions</div>
-        <button class="modal-close-btn" onclick="closePricing()">Back to Toolkit</button>
-    </div>
-</div>
-
-<!-- ═══════════════ ACCOUNT MODAL ═══════════════ -->
-<div class="modal-overlay" id="accountModal">
-    <div class="modal-card">
-        <div class="avatar-wrap">
-            <div class="avatar-img" id="avatarEl">
-                <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
-            </div>
-            <label class="cam-btn" for="avatarFile">
-                <svg viewBox="0 0 24 24"><path d="M4 4h3l2-2h6l2 2h3c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2zm8 3c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm0 2c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3z"/></svg>
-            </label>
-            <input type="file" id="avatarFile" accept="image/*" onchange="loadAvatar(event)">
-        </div>
-        <div class="modal-name" id="modalName">Verified Pro User</div>
-        <div class="modal-sub">Rock Strike Guitars — Pro Toolkit</div>
-        <div class="status-msg" id="statusMsg" style="display:none;"></div>
-
-        <div class="modal-sec">Your Profile</div>
-        <input type="text"  class="modal-input" id="nameInput"   placeholder="Full Name"         oninput="updateName(this.value)">
-        <input type="email" class="modal-input" id="emailInput"  placeholder="Email Address" oninput="validateEmail(this.value)">
-        <div id="emailMsg" style="font-size:11px;margin:-6px 0 8px 4px;display:none;"></div>
-        <div class="input-row">
-            <select id="instrumentSelect" onchange="saveField('instrument',this.value)">
-                <option value="">Instrument</option>
-                <option>Electric Guitar</option>
-                <option>Acoustic Guitar</option>
-                <option>Bass Guitar</option>
-                <option>12-String Guitar</option>
-                <option>Classical Guitar</option>
-            </select>
-            <select id="skillSelect" onchange="saveField('skill',this.value)">
-                <option value="">Skill Level</option>
-                <option>Beginner</option>
-                <option>Intermediate</option>
-                <option>Advanced</option>
-                <option>Professional</option>
-            </select>
-        </div>
-        <div class="input-row">
-            <select id="genreSelect" onchange="saveField('genre',this.value)">
-                <option value="">Genre</option>
-                <option>Christian Rock</option>
-                <option>Worship</option>
-                <option>Blues Rock</option>
-                <option>Hard Rock</option>
-                <option>Metal</option>
-                <option>Country</option>
-                <option>Acoustic / Folk</option>
-            </select>
-            <select id="goalSelect" onchange="saveField('goal',this.value)">
-                <option value="">My Goal</option>
-                <option>Worship Team</option>
-                <option>Play Live Shows</option>
-                <option>Record Music</option>
-                <option>Personal Growth</option>
-                <option>Teach Others</option>
-            </select>
-        </div>
-        <input type="text" class="modal-input" id="bandInput" placeholder="Church / Band Name (optional)" oninput="saveField('band',this.value)">
-
-        <div class="modal-sec">Your Plan</div>
-        <div class="tier-row" style="margin-bottom:14px;">
-            <div class="tier-box tier-free" id="planFreeBox">
-                <div class="tier-name">Free</div>
-                <div class="tier-price" style="color:var(--muted);font-size:18px;">$0</div>
-                <div class="tier-sub">Always free</div>
-                <div class="tier-feat">✓ <span>Tuner</span><br>✓ <span>4 themes</span><br>✓ <span>4/4 metro</span><br>✗ Pro themes<br>✗ Beat sounds</div>
-            </div>
-            <div class="tier-box tier-pro" id="planProBox">
-                <div class="tier-name">Pro</div>
-                <div class="tier-price" style="font-size:18px;">$14.99</div>
-                <div class="tier-sub">One-time · Lifetime</div>
-                <div class="tier-feat">✓ <span>Everything</span><br>✓ <span>11 Pro themes</span><br>✓ <span>All time sigs</span><br>✓ <span>Beat sounds</span><br>✓ <span>Future updates</span></div>
-                <button class="upgrade-btn" onclick="closeAccount();openPricing();">Upgrade Now →</button>
-            </div>
-        </div>
-
-        <div class="modal-sec">License Details</div>
-        <div class="meta-box">
-            <div class="meta-row"><span class="meta-k">Product</span><span class="meta-v">Rock Strike Guitars Pro</span></div>
-            <div class="meta-row"><span class="meta-k">Engine</span><span class="meta-v">Rock Strike Labs v4</span></div>
-            <div class="meta-row"><span class="meta-k">License</span><span class="meta-v">RSL-LIFETIME-PRO</span></div>
-            <div class="meta-row"><span class="meta-k">Plan</span><span class="meta-v" id="planLabel">Lifetime Pro</span></div>
-            <div class="meta-row"><span class="meta-k">Status</span><span class="meta-v" id="metaStatus" style="color:var(--green)">Active — Paid In Full</span></div>
-        </div>
-
-        <div class="modal-sec">Terms, Disclaimer & Faith Statement</div>
-        <div class="disc-box">
-            <div class="disc-sec">
-                <div class="disc-head">✝ Faith Statement</div>
-                <div class="disc-text">Rock Strike Guitars is a faith-based platform built on Christian values. Our tools and content are created to honor God and serve the guitar community. We believe music is a gift from the Lord.</div>
-            </div>
-            <div class="disc-sec">
-                <div class="disc-head">30-Day Money-Back Guarantee</div>
-                <div class="disc-text">All purchases are backed by a 30-day refund guarantee. Contact rockstrikelabs@gmail.com within 30 days. Upon approval, access remains active during a brief grace period before the license is deactivated.</div>
-            </div>
-            <div class="disc-sec">
-                <div class="disc-head">Instrument & Equipment Safety</div>
-                <div class="disc-text">Rock Strike Labs and Rock Strike Guitars assume no liability for damage to instruments or equipment from use of this tuning tool. Always tune gradually. Over-tightening strings can cause breakage or neck stress.</div>
-            </div>
-            <div class="disc-sec">
-                <div class="disc-head">Accuracy Disclaimer</div>
-                <div class="disc-text">This tuner uses real-time microphone input and autocorrelation pitch detection. Accuracy may vary based on device microphone quality and ambient noise. Intended as a practice aid.</div>
-            </div>
-            <div class="disc-sec">
-                <div class="disc-head">Intellectual Property</div>
-                <div class="disc-text">All software, design, and content are the exclusive property of Rock Strike Labs &copy; 2026. Unauthorized reproduction or resale is strictly prohibited.</div>
-            </div>
-        </div>
-
-        <div class="dev-box">
-            <div class="dev-title">🛠 Demo Controls — Remove Before Launch</div>
-            <div class="dev-grid">
-                <button class="dev-btn" onclick="simRefund('pending')">Simulate Refund</button>
-                <button class="dev-btn" onclick="simRefund('expired')">Expire License</button>
-            </div>
-            <div class="dev-grid">
-                <button class="dev-btn g" onclick="setTier('pro')">Set Pro Tier</button>
-                <button class="dev-btn" onclick="setTier('free')">Set Free Tier</button>
-            </div>
-        </div>
-
-        <button class="modal-close-btn" onclick="closeAccount()">Back to Pro Tools</button>
-    </div>
 </div>
 
 <script>
@@ -1077,15 +789,11 @@ function buildChordChart() {
 // ── FAQ accordion ──────────────────────────────────────────────
 const FAQS = [
     { q: 'Why does the tuner need microphone access?', a: 'The tuner listens to your guitar through your device microphone to detect pitch in real time. No audio is recorded, saved, or sent anywhere — it is processed instantly on your device and discarded.' },
-    { q: 'The tuner needs a secure connection — what does that mean?', a: 'Browsers only allow microphone access over secure https:// connections. If you opened this as a local file instead of the live website link, the tuner will show "offline." Always use the official link to access it.' },
+    { q: 'The tuner needs a secure connection — what does that mean?', a: 'Open the tuner on an HTTPS site or on localhost for reliable microphone access. If microphone access is unavailable when opening the downloaded file directly, reference tones and the metronome still work.' },
     { q: 'Why is the note display jumping around?', a: 'Background noise can confuse pitch detection. Try lowering the Mic Sensitivity slider on the Tuner tab, find a quieter spot, or move closer to the microphone.' },
-    { q: 'What is the difference between Acoustic and Electric mode?', a: 'Acoustic mode applies a filter tuned for the natural frequency range of an acoustic guitar through a built-in mic. Electric / Line-In mode is unfiltered, better suited for electric guitars or direct line-in input. Electric mode is a Pro feature.' },
-    { q: 'What comes with the free version?', a: 'Free includes the chromatic tuner, 4 themes, standard 4/4 metronome with click sound, string reference tones, the chord chart, and this help guide.' },
-    { q: 'What do I get with Pro?', a: 'Pro unlocks 11 additional themes, all time signatures, custom beat sounds (Kick, Snare, Wood, Cowbell, Rimshot, Hi-Hat), rhythm subdivisions (8th, 16th, triplets, gallop, shuffle), and Electric / Line-In tuner mode. It is a one-time $14.99 payment — no subscription.' },
-    { q: 'Is this a subscription?', a: 'No. Pro is a single one-time payment of $14.99 that unlocks all current and future Pro features permanently.' },
+    { q: 'What is the difference between Acoustic and Electric mode?', a: 'Acoustic mode applies a filter tuned for the natural frequency range of an acoustic guitar through a built-in mic. Electric / Line-In mode is unfiltered, better suited for electric guitars or direct line-in input.' },
     { q: 'What is a gallop rhythm?', a: 'A gallop is a long-short-short rhythmic pattern within each beat, common in metal and rock — it sounds like "DUM-da-da, DUM-da-da." Reverse gallop flips it to short-short-long, "da-da-DUM."' },
-    { q: 'How do I report a problem or ask a question?', a: 'Tap the Support button at the top of the screen, or email <strong>rockstrikelabs@gmail.com</strong> directly. We read every message.' },
-    { q: 'Can I get a refund?', a: 'Yes — all Pro purchases include a 30-day money-back guarantee. Contact rockstrikelabs@gmail.com within 30 days of purchase.' }
+    { q: 'How do I report a problem or ask a question?', a: 'Tap the Support button at the top of the screen, or email <strong>rockstrikelabs@gmail.com</strong> directly. We read every message.' }
 ];
 
 function buildFAQ() {
@@ -1110,65 +818,8 @@ function toggleFAQ(i) {
     items[i].classList.toggle('open');
 }
 
-// ── Tier state ────────────────────────────────────────────────
-let currentTier = 'pro';
-const PRO_SKINS = ['skin-overdrive','skin-sunburst','skin-gothic','skin-synthwave','skin-platinum','skin-stealth','skin-cyberpunk','skin-royal','skin-sanctuary','skin-frost','skin-acid'];
-
-function setTier(t) {
-    currentTier = t;
-    if (t !== 'pro') {
-        subdivision = 'quarter';
-        const sel = document.getElementById('subdivSelect');
-        if (sel) sel.value = 'quarter';
-    }
-    updateStatusMsg();
-    updatePlanBoxes();
-    buildBeatDots();
-    if (typeof resetPractice === 'function') resetPractice();
-    document.getElementById('metaStatus').textContent = t === 'pro' ? 'Active — Paid In Full' : 'Free Tier';
-    document.getElementById('metaStatus').style.color  = t === 'pro' ? 'var(--green)' : 'var(--muted)';
-    document.getElementById('planLabel').textContent   = t === 'pro' ? 'Lifetime Pro' : 'Free';
-}
-
-function updatePlanBoxes() {
-    const fb = document.getElementById('planFreeBox');
-    const pb = document.getElementById('planProBox');
-    if (currentTier === 'pro') {
-        pb.style.outline = '2px solid var(--green)'; pb.style.opacity = '1';
-        fb.style.outline = 'none'; fb.style.opacity = '0.4';
-    } else {
-        fb.style.outline = '2px solid var(--btn-border)'; fb.style.opacity = '1';
-        pb.style.outline = 'none'; pb.style.opacity = '0.6';
-    }
-}
-
-function updateStatusMsg() {
-    const el = document.getElementById('statusMsg');
-    if (!el) return;
-    if (currentTier === 'pro') {
-        el.className = 'status-msg pro';
-        el.innerHTML = '✓ &nbsp;Lifetime Pro — All features unlocked.';
-    } else if (currentTier === 'pending') {
-        el.className = 'status-msg amber';
-        el.innerHTML = '⚠ &nbsp;Refund in progress — access active during grace period.';
-    } else {
-        el.className = 'status-msg free';
-        el.innerHTML = 'Free Tier &nbsp;·&nbsp; <a href="#" onclick="closeAccount();openPricing();return false;">Upgrade to Pro — $14.99 →</a>';
-    }
-    el.style.display = 'block';
-}
-
 // ── DOMContentLoaded ──────────────────────────────────────────
 window.addEventListener('DOMContentLoaded', () => {
-    ['name','email','instrument','skill','genre','goal','band'].forEach(f => {
-        try {
-            const v = localStorage.getItem('rsg_' + f); if (!v) return;
-            const el = document.getElementById(f === 'name' ? 'nameInput' : f === 'email' ? 'emailInput' : f === 'band' ? 'bandInput' : f + 'Select');
-            if (el) el.value = v;
-            if (f === 'name') applyName(v);
-        } catch(e) {}
-    });
-    try { const t = localStorage.getItem('rsg_tier'); if (t) currentTier = t; } catch(e) {}
     try {
         const sv = localStorage.getItem('rsg_sensitivity');
         const sliderVal = sv || '3';
@@ -1178,92 +829,11 @@ window.addEventListener('DOMContentLoaded', () => {
     buildBeatDots();
     buildChordChart();
     buildFAQ();
-    updateStatusMsg();
-    updatePlanBoxes();
 });
 
-// ── Profile ───────────────────────────────────────────────────
-function validateEmail(v) {
-    const msg = document.getElementById('emailMsg');
-    const valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim());
-    if (v.trim() === '') {
-        msg.style.display = 'none';
-        return;
-    }
-    if (valid) {
-        msg.textContent = '✓ Email looks good!';
-        msg.style.color = 'var(--green)';
-        msg.style.display = 'block';
-        saveField('email', v.trim());
-    } else {
-        msg.textContent = '✗ Please enter a valid email — example: name@gmail.com';
-        msg.style.color = 'var(--accent)';
-        msg.style.display = 'block';
-    }
-}
-function saveField(k, v) { try { localStorage.setItem('rsg_' + k, v); } catch(e) {} }
-function updateName(v) { const n = v.trim(); saveField('name', n); applyName(n); }
-function applyName(n) {
-    document.getElementById('modalName').textContent = n ? `Welcome, ${n}!` : 'Verified Pro User';
-    document.getElementById('brandSub').textContent  = n ? `Welcome back, ${n}!` : 'Christian Rock Guitar Pro Toolkit';
-}
-function loadAvatar(e) {
-    const f = e.target.files[0]; if (!f) return;
-    const r = new FileReader();
-    r.onload = ev => { document.getElementById('avatarEl').innerHTML = `<img src="${ev.target.result}" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">`; };
-    r.readAsDataURL(f);
-}
-
-// ── Modals ────────────────────────────────────────────────────
-function openPricing()  { document.getElementById('pricingModal').style.display  = 'block'; }
-function closePricing() { document.getElementById('pricingModal').style.display  = 'none';  }
-function openAccount()  { updatePlanBoxes(); document.getElementById('accountModal').style.display = 'block'; }
-function closeAccount() { document.getElementById('accountModal').style.display  = 'none';  }
-function openLock()     { document.getElementById('lockOverlay').style.display   = 'flex';  }
-function closeLock()    { document.getElementById('lockOverlay').style.display   = 'none';  }
-
-function handleUpgrade() {
-    window.open('https://rockstrike.gumroad.com/l/kenkdg', '_blank');
-}
-
-// ── Skin ──────────────────────────────────────────────────────
-let lastFreeSkin = '';
+// ── Theme ─────────────────────────────────────────────────────
 function handleSkinChange() {
-    const val = document.getElementById('skinSelect').value;
-    if (PRO_SKINS.includes(val) && currentTier !== 'pro') {
-        document.getElementById('skinSelect').value = lastFreeSkin;
-        openLock(); return;
-    }
-    lastFreeSkin = PRO_SKINS.includes(val) ? lastFreeSkin : val;
-    document.body.className = val;
-}
-
-// ── Refund demo ───────────────────────────────────────────────
-function simRefund(state) {
-    if (state === 'pending') {
-        currentTier = 'pending';
-        const exp = new Date(); exp.setDate(exp.getDate() + 3);
-        const es = exp.toLocaleDateString('en-US',{month:'2-digit',day:'2-digit',year:'numeric'});
-        const b = document.getElementById('refundBanner');
-        b.textContent = `⚠ Refund initiated. Your Pro access remains active until ${es}.`;
-        b.style.display = 'block';
-        document.getElementById('metaStatus').textContent = 'Refund Pending';
-        document.getElementById('metaStatus').style.color = 'var(--amber)';
-        updateStatusMsg(); closeAccount();
-    } else {
-        currentTier = 'free'; stopTuner(); stopMetro();
-        document.getElementById('lockoutScreen').style.display = 'flex';
-        closeAccount();
-    }
-}
-function resetState() {
-    currentTier = 'pro';
-    document.getElementById('lockoutScreen').style.display = 'none';
-    document.getElementById('refundBanner').style.display  = 'none';
-    document.getElementById('metaStatus').textContent = 'Active — Paid In Full';
-    document.getElementById('metaStatus').style.color = 'var(--green)';
-    document.getElementById('planLabel').textContent  = 'Lifetime Pro';
-    updateStatusMsg(); updatePlanBoxes();
+    document.body.className = document.getElementById('skinSelect').value;
 }
 
 // ── Reference tones ───────────────────────────────────────────
@@ -1366,7 +936,7 @@ async function startTuner() {
     if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
         lbl.textContent = 'Mic not supported on this browser/page';
         lbl.style.color = 'var(--accent)';
-        alert('Microphone access is not available.\n\nThis usually means the page is not loaded over a secure https:// connection, or your browser does not support microphone input.\n\nMake sure you are using the live rockstrikeguitars link, not a local file.');
+        alert('Microphone access is not available.\n\nThis usually means the page is not loaded over a secure https:// connection, or your browser does not support microphone input.\n\nOpen this tuner over HTTPS or on localhost, then allow microphone access.');
         return;
     }
 
@@ -1429,7 +999,6 @@ function stopTuner() {
 }
 
 function toggleMode() {
-    if (currentTier !== 'pro' && inputMode === 'acoustic') { openLock(); return; }
     inputMode = inputMode === 'acoustic' ? 'electric' : 'acoustic';
     document.getElementById('modeBtn').textContent = inputMode === 'acoustic' ? 'Acoustic' : 'Electric / Line-In';
     if (tunerOn) { stopTuner(); startTuner(); }
@@ -1536,11 +1105,6 @@ function updateSoundSlot() {
 }
 
 function setSubdivision() {
-    if (currentTier !== 'pro') {
-        document.getElementById('subdivSelect').value = 'quarter';
-        openLock();
-        return;
-    }
     subdivision = document.getElementById('subdivSelect').value;
     buildBeatDots();
 }
@@ -1578,10 +1142,10 @@ function playSound(name,time,vol) {
 function previewSound(name) { resumeCtx().then(() => playSound(name, getCtx().currentTime + 0.01, 0.7)); }
 
 function getBeatSound(idx) {
-    if (!accentOn) return { sound: currentTier === 'pro' ? soundStd : 'click', vol: 1.1 };
-    if (idx === 0) return { sound: currentTier === 'pro' ? soundDown : 'click', vol: 1.5 };
-    if ((idx === 1 || idx === 3) && beatsPerBar >= 4) return { sound: currentTier === 'pro' ? soundBack : 'click', vol: 1.1 };
-    return { sound: currentTier === 'pro' ? soundStd : 'click', vol: 0.85 };
+    if (!accentOn) return { sound: soundStd, vol: 1.1 };
+    if (idx === 0) return { sound: soundDown, vol: 1.5 };
+    if ((idx === 1 || idx === 3) && beatsPerBar >= 4) return { sound: soundBack, vol: 1.1 };
+    return { sound: soundStd, vol: 0.85 };
 }
 
 function buildBeatDots() {
@@ -1603,14 +1167,6 @@ function buildBeatDots() {
         });
         el.appendChild(beatGroup);
     }
-    const panel = document.getElementById('soundPanel');
-    const lock  = document.getElementById('soundLock');
-    if (panel && lock) {
-        panel.style.display = currentTier === 'pro' ? 'block' : 'none';
-        lock.style.display  = currentTier === 'pro' ? 'none'  : 'block';
-    }
-    const subdivLock = document.getElementById('subdivLockNotice');
-    if (subdivLock) subdivLock.style.display = currentTier === 'pro' ? 'none' : 'block';
 }
 
 function setTimeSig() {
@@ -1633,10 +1189,7 @@ function scheduler() {
 
     while (nextBeatTime < c.currentTime + 0.1) {
         const { sound, vol: beatVol } = getBeatSound(currentBeat);
-        const useSubdivision = currentTier === 'pro';
-
-        if (!useSubdivision || ticks.length === 1) {
-            // Simple quarter-note click (free tier or quarter selected)
+        if (ticks.length === 1) {
             playSound(sound, nextBeatTime, beatVol);
             const delay = Math.max(0, (nextBeatTime - c.currentTime) * 1000);
             const beat = currentBeat;
@@ -1646,7 +1199,7 @@ function scheduler() {
             ticks.forEach((tk, ti) => {
                 const tickTime = nextBeatTime + (tk.pos * beatDur);
                 const tickVol = ti === 0 ? beatVol : beatVol * tk.weight;
-                const tickSound = ti === 0 ? sound : (currentTier === 'pro' ? soundStd : 'click');
+                const tickSound = ti === 0 ? sound : soundStd;
                 playSound(tickSound, tickTime, tickVol);
                 const delay = Math.max(0, (tickTime - c.currentTime) * 1000);
                 const beat = currentBeat, tickI = ti;
@@ -1732,7 +1285,7 @@ function resetPractice() {
     clearPracticeTicker(); practiceRunning=false; practicePaused=false; practicePhase='play'; practiceRound=1;
     if (metroOn) stopMetro(true);
     practiceRemaining=practiceNumber('practicePlay',300,5,7200);
-    practiceTotalRounds= currentTier === 'pro' ? practiceNumber('practiceRounds',3,1,99) : 1;
+    practiceTotalRounds=practiceNumber('practiceRounds',3,1,99);
     paintPractice();
 }
 function practiceNextPhase() {
@@ -1757,8 +1310,8 @@ async function togglePractice() {
         paintPractice(); return;
     }
     practicePlaySeconds=practiceNumber('practicePlay',300,5,7200);
-    practiceRestSeconds=currentTier==='pro' ? practiceNumber('practiceRest',30,0,600) : 0;
-    practiceTotalRounds=currentTier==='pro' ? practiceNumber('practiceRounds',3,1,99) : 1;
+    practiceRestSeconds=practiceNumber('practiceRest',30,0,600);
+    practiceTotalRounds=practiceNumber('practiceRounds',3,1,99);
     practiceRemaining=practicePlaySeconds; practiceRound=1; practicePhase='play';
     try { await resumeCtx(); } catch(e) { document.getElementById('practiceStatus').textContent='AUDIO UNAVAILABLE'; return; }
     if (metroOn) stopMetro(true);
